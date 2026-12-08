@@ -28,8 +28,13 @@ stylesheet.replaceSync(`
         flex-direction: column;
         justify-content: center;
         gap: 12px;
-        background: var(--popup-background-light);
+        background: linear-gradient(
+            145deg,
+            light-dark(#f5efec, #302724),
+            light-dark(#e7e2e2, #242424)
+        );
         border: 1px solid color-mix(in srgb, currentColor 20%, transparent);
+        box-shadow: 0 8px 20px light-dark(rgb(74 42 27 / 10%), rgb(0 0 0 / 28%));
         text-align: left;
 
         h3, p { margin: 0; }
