@@ -65,13 +65,13 @@ stylesheet.replaceSync(`
 `);
 
 const members = [
-    { name: "Adrian Dingley", role: "Tenor, Lead, Bass", img: "/assets/members/Default.jpg" },
-    { name: "Grenville Shipley", role: "Tenor, Baritone", img: "/assets/members/Default.jpg" },
-    { name: "Mark Davis", role: "Bass, Lead", img: "/assets/members/Default.jpg" },
+    { name: "Adrian Dingley", role: "Tenor, Lead, Bass", img: "/assets/members/Ade.jpg" },
+    { name: "Grenville Shipley", role: "Tenor, Baritone", img: "/assets/members/Gren.jpg" },
+    { name: "Mark Davis", role: "Bass, Lead", img: "/assets/members/MarkD.jpg" },
     { name: "Paul Gardner", role: "Tenor, Lead, Bass", img: "/assets/members/Paul.jpg" },
     { name: "Paul Withers", role: "Bass, Lead, Baritone", img: "/assets/members/PaulWithers.jpg" },
     { name: "Ralph Brindley", role: "Baritone, Tenor, Lead", img: "/assets/members/Ralph.jpg" },
-    { name: "Simon Bligh", role: "Lead", img: "/assets/members/Default.jpg" },
+    { name: "Simon Bligh", role: "Lead", img: "/assets/members/Si.jpg" },
 ]
 
 class MembersPage extends HTMLElement {
